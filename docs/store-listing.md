@@ -62,17 +62,15 @@ Source code and issue tracker: https://github.com/niewiemczego/Xtend
 | Asset | Size | File / to do |
 | --- | --- | --- |
 | Store icon | 128 × 128 | `extension/icons/icon-128.png` (96 px artwork + 16 px padding) |
-| Screenshots (1–5) | 1280 × 800 or 640 × 400 | `design/store/screenshot-download-video.png`, `design/store/screenshot-clean-links.png` |
+| Screenshots (1–5) | 1280 × 800 or 640 × 400 | `design/store/screenshot-new-in-0.3.png`, `design/store/screenshot-download-video.png`, `design/store/screenshot-clean-links.png` |
 | Small promo tile (optional) | 440 × 280 | `design/store/promo-tile-small.png` – only a 157 × 100 preview so far; the 440 × 280 file is still needed |
 
-Upload the screenshots in this order: `screenshot-download-video.png` (Download video in the Share
-menu), then `screenshot-clean-links.png` (Copy link without tracking parameters).
+Upload the screenshots in this order: `screenshot-new-in-0.3.png` (what's new: Copy embed link, Download
+video for all videos at once and Download photo(s) in the Share menu), then `screenshot-download-video.png` (Download video in the
+Share menu), then `screenshot-clean-links.png` (Copy link without tracking parameters).
 
-New in 0.3.0 and not shown yet – worth a screenshot each:
-
-- **Download photo(s)** in the Share menu of a multi-photo post
-- **Copy embed link** in the Share menu, or a fixupx.com link playing its video in Discord / Telegram
-  (no own handle, avatar or chat names in view)
+Still worth adding: a fixupx.com link playing its video in Discord / Telegram (no own handle,
+avatar or chat names in view).
 
 More screenshots to consider (light theme, a public post, nothing personal in view – no own handle,
 DMs or notifications):
