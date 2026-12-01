@@ -31,7 +31,7 @@ where it goes is listed in [`docs/store-listing.md`](../docs/store-listing.md#gr
 | --- | --- | --- |
 | `store/screenshot-download-video.png` | 1280 × 800 | Share menu with **Download video** highlighted |
 | `store/screenshot-clean-links.png` | 1280 × 800 | **Copy link** highlighted, link before / after cleaning |
-| `store/screenshot-new-in-0.3.png` | 1280 × 800 | what's new in 0.3: **Copy embed link** and **Download photo(s)** highlighted, a fixupx.com link |
+| `store/screenshot-new-in-0.3.png` | 1280 × 800 | what's new in 0.3: **Copy embed link**, **Download video** (all at once) and **Download photo(s)** highlighted, a fixupx.com link |
 | `store/promo-tile-small.png` | 157 × 100 | small promo tile preview (the store wants 440 × 280) |
 
 `store/screenshot-new-in-0.3.html` is the source of that screenshot – the menu is redrawn, so

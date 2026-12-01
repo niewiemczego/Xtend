@@ -19,7 +19,7 @@
       #121217;
     position: relative;
   }
-  .left { position: absolute; left: 96px; top: 0; bottom: 0; width: 470px; display: flex; flex-direction: column; justify-content: center; }
+  .left { position: absolute; left: 96px; top: 0; bottom: 0; width: 500px; display: flex; flex-direction: column; justify-content: center; }
   .brand { display: flex; align-items: center; gap: 22px; margin-bottom: 42px; }
   .brand svg { width: 72px; height: 72px; flex: none; }
   .brand .name { font-size: 28px; font-weight: 600; line-height: 1.2; }
@@ -30,8 +30,8 @@
     color: #c7c3ff; background: rgba(79, 70, 229, 0.22); border: 1px solid rgba(129, 120, 255, 0.45);
     padding: 7px 14px; border-radius: 999px; margin-bottom: 22px;
   }
-  h1 { font-size: 54px; font-weight: 700; line-height: 1.17; letter-spacing: -0.01em; margin-bottom: 30px; }
-  .points { list-style: none; display: flex; flex-direction: column; gap: 16px; }
+  h1 { font-size: 52px; font-weight: 700; line-height: 1.17; letter-spacing: -0.01em; margin-bottom: 30px; }
+  .points { list-style: none; display: flex; flex-direction: column; gap: 14px; }
   .points li { font-size: 22px; line-height: 1.45; color: #a3a3ad; padding-left: 26px; position: relative; }
   .points li::before { content: ''; position: absolute; left: 0; top: 12px; width: 9px; height: 9px; border-radius: 50%; background: #6d63ff; }
   .points b { color: #fff; font-weight: 600; }
@@ -45,16 +45,17 @@
   .item {
     height: 76px; display: flex; align-items: center; gap: 26px;
     padding: 0 30px; border-radius: 18px; border: 3px solid transparent;
-    font-size: 29px; font-weight: 700; position: relative;
+    font-size: 29px; font-weight: 700; position: relative; white-space: nowrap;
   }
   .item + .item { margin-top: 4px; }
   .item svg { width: 34px; height: 34px; flex: none; }
   .item.hl { border-color: #f0303f; background: #1f1f24; }
   .new {
     margin-left: auto; font-size: 15px; font-weight: 700; letter-spacing: 0.08em;
-    color: #fff; background: #4f46e5; padding: 5px 11px; border-radius: 999px;
+    color: #fff; background: #4f46e5; padding: 5px 11px; border-radius: 999px; white-space: nowrap;
   }
 
+  .new.all { background: #1f7a45; }
   .chip {
     position: absolute; left: 640px; top: 672px; width: 544px; height: 66px;
     display: flex; align-items: center; gap: 16px; padding: 0 26px;
@@ -88,9 +89,10 @@
       </div>
     </div>
     <div class="badge">New in 0.3</div>
-    <h1>Every photo in one click. Videos that play in chat.</h1>
+    <h1>Every video<br>and photo<br>in one click.</h1>
     <ul class="points">
-      <li><b>Download photo(s)</b> saves all photos of a post in original quality.</li>
+      <li><b>Download video</b> saves all videos and GIFs of a post at once.</li>
+      <li><b>Download photo(s)</b> saves all its photos in original quality.</li>
       <li><b>Copy embed link</b> – paste it in Discord or Telegram and the video plays inline.</li>
     </ul>
   </div>
@@ -117,9 +119,10 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 5.5l4 4L9 19H5v-4z"/><path d="M4 4.5v3M2.5 6h3"/></svg>
       Post video
     </div>
-    <div class="item">
+    <div class="item hl">
       <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M4.5 14v5.5h15V14"/></svg>
       Download video
+      <span class="new all">ALL AT ONCE</span>
     </div>
     <div class="item hl">
       <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M4.5 14v5.5h15V14"/></svg>
